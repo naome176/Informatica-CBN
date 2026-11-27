@@ -5,9 +5,9 @@
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/naome176/Informatica-CBN/issues/8)
-- [E) Bouw en eerste tests](https://github.com/TEAM/REPO/issues/NUMMER-E)
-- [I) Verbetering en hertests](https://github.com/TEAM/REPO/issues/NUMMER-I)
-- [M) Uitleg en samenwerking](https://github.com/TEAM/REPO/issues/NUMMER-M)
+- [E) Bouw en eerste tests](https://github.com/naome176/Informatica-CBN/issues/9)
+- [I) Verbetering en hertests](https://github.com/naome176/Informatica-CBN/issues/10)
+- [M) Uitleg en samenwerking](https://github.com/naome176/Informatica-CBN/issues/11)
 
 ## Zo gebruik je het
 1. [We beginnen met het orienteren op de opdracht]

@@ -1,72 +1,204 @@
-<!DOCTYPE html>
-<html lang="nl">
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <title>Onze Startpagina</title>
-    <style>
-        /* Dark theme gebaseerd op de game-stijl */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0b1320; /* Zeer donkerblauwe achtergrond */
-            color: #e2e8f0; /* Lichtgrijze/witte tekst voor goede leesbaarheid */
-            margin: 40px auto;
-            max-width: 800px;
-            line-height: 1.6;
-            padding: 0 20px;
-        }
-        h1 {
-            color: #ffffff;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-size: 2.5em;
-            margin-bottom: 10px;
-        }
-        h2 {
-            color: #ffffff;
-            margin-top: 40px;
-            font-size: 1.3em;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-        p {
-            color: #8fa0b5; /* Subtiel grijs/blauw voor de normale tekst */
-            font-size: 1.1em;
-        }
-        ul {
-            background-color: #111c2e; /* Donkerblauwe 'kaart' net als de kaders in je voorbeeld */
-            padding: 30px 40px;
-            border-radius: 8px;
-            border: 1px solid #2d4a77; /* Blauwe rand */
-            list-style-type: none;
-            margin-top: 20px;
-        }
-        li {
-            margin-bottom: 20px;
-            padding-bottom: 20px;
-            border-bottom: 1px solid #1e2e4a;
-        }
-        li:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-            padding-bottom: 0;
-        }
-        strong {
-            color: #f5a623; /* Oranje/gele accentkleur van de knoppen/icoontjes in je voorbeeld */
-            display: block; /* Zet de titel van het model op een eigen regel voor een strakker uiterlijk */
-            margin-bottom: 5px;
-            font-size: 1.1em;
-            text-transform: uppercase;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kloop Coffee</title>
+<meta name="description" content="Kloop Coffee, Jakarta Selatan. Kopi, makanan hangat dan tempat nyaman.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Ons Product</h1>
-    <p>Een educatief spel waarmee leerlingen van verschillende leerjaren op een leuke manier kunnen leren voor hun vakken, toetsen en examens. Het basisspel is uit te breiden met specifieke lesstof en oefenbestanden per vak.</p>
 
-    <h2>Top 3 Verdienmodellen</h2>
-    <ul>
-        <li><strong>1. Eenmalige aankoop met uitbreidingen (DLC)</strong> We verkopen het basisspel voor een vaste prijs inclusief basismateriaal. Specifieke lesmodules, extra vakken of examentrainingen kunnen als losse uitbreidingspakketten worden bijgekocht.</li>
-        <li><strong>2. Freemium (In-app aankopen)</strong> We bieden het spel met een standaardvak gratis aan. Leerlingen betalen vervolgens een klein bedrag om extra vakken of specifieke lesbestanden vrij te spelen.</li>
-        <li><strong>3. Abonnement (Subscription)</strong> We vragen een vast bedrag per maand of schooljaar. Zolang leerlingen betalen, krijgen ze onbeperkt toegang tot het spel en al het (steeds vernieuwde) lesmateriaal en de oefenbestanden voor alle vakken.</li>
-    </ul>
+<header class="site-header">
+  <nav class="container nav">
+    <a class="logo-link" href="#top" aria-label="Kloop Coffee">
+      <img class="logo-nav" src="images/logo-dark.png" alt="Kloop Coffee">
+    </a>
+    <div class="nav-links">
+      <a class="navlink" href="#menu" data-i18n="navMenu">Menu</a>
+      <a class="navlink" href="#story" data-i18n="navStory">Cerita Kami</a>
+      <a class="navlink" href="#visit" data-i18n="navVisit">Kunjungi Kami</a>
+      <div class="lang-switch" role="group" aria-label="Language / Bahasa">
+        <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-accent" href="https://wa.me/62811137272" data-i18n="order">Pesan via WhatsApp</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="container hero">
+    <div class="hero-text">
+      <p class="eyebrow" data-i18n="eyebrow">Kopi &amp; makanan</p>
+      <h1 data-i18n="h1">Kopi enak, bikin kamu balik lagi.</h1>
+      <p class="hero-sub" data-i18n="heroSub">Kopi yang dibuat dengan teliti, makanan hangat, dan tempat nyaman untuk duduk selama kamu mau.</p>
+      <div class="button-row">
+        <a class="btn btn-dark" href="#menu" data-i18n="seeMenu">Lihat menu</a>
+        <a class="btn btn-outline" href="#visit" data-i18n="findUs">Cara ke sini</a>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <img class="arch" src="images/doppio-shot.jpg" alt="Doppio Shot ice shaken espresso in a Kloop Coffee cup">
+      <img class="arch arch-lower" src="images/es-kopi-susu-gula-aren.jpg" alt="Es Kopi Susu Gula Aren in a Kloop Coffee cup">
+    </div>
+  </section>
+
+  <section id="menu" class="menu-section">
+    <div class="container menu-inner">
+
+      <div class="menu-head">
+        <div class="menu-head-text">
+          <h2 data-i18n="menuTitle">Menu Kami</h2>
+          <p data-i18n="menuNote">Pesan atau tanya harga lewat WhatsApp.</p>
+        </div>
+        <a class="btn btn-dark" href="https://wa.me/62811137272" data-i18n="order">Pesan via WhatsApp</a>
+      </div>
+
+      <div class="menu-group">
+        <h3 data-i18n="drinks">Minuman</h3>
+        <div class="grid grid-drinks">
+          <article class="card">
+            <img class="arch" src="images/es-kopi-susu-gula-aren.jpg" alt="Es Kopi Susu Gula Aren">
+            <div class="card-body">
+              <h4>Es Kopi Susu Gula Aren</h4>
+              <p data-i18n="d1">Kopi susu dingin dengan gula aren.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="arch" src="images/doppio-shot.jpg" alt="Doppio Shot ice shaken espresso">
+            <div class="card-body">
+              <h4>Doppio Shot</h4>
+              <p data-i18n="d2">Ice shaken espresso.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="arch" src="images/oreo-coffee-frappe.jpg" alt="Oreo Coffee Frappe">
+            <div class="card-body">
+              <h4>Oreo Coffee Frappe</h4>
+              <p data-i18n="d3">Kopi frappe dengan krim dan Oreo.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="arch" src="images/dark-choco-coffee-frappe.jpg" alt="Dark Choco Coffee Frappe">
+            <div class="card-body">
+              <h4>Dark Choco Coffee Frappe</h4>
+              <p data-i18n="d4">Kopi frappe cokelat pekat dengan whipped cream.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="arch" src="images/matcha-frappe.jpg" alt="Matcha Frappe">
+            <div class="card-body">
+              <h4>Matcha Frappe</h4>
+              <p data-i18n="d5">Frappe matcha dengan whipped cream.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="arch" src="images/lychee-bright.jpg" alt="Lychee Bright">
+            <div class="card-body">
+              <div class="card-title-row">
+                <h4>Lychee Bright</h4>
+                <span class="tag" data-i18n="newTag">Baru</span>
+              </div>
+              <p data-i18n="d6">Rasa baru: lychee segar dengan mint.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="menu-group">
+        <h3 data-i18n="food">Makanan</h3>
+        <div class="grid grid-food">
+          <article class="card">
+            <img class="round" src="images/sei-sapi-sambal-matah.jpg" alt="Se'i Sapi Sambal Matah">
+            <div class="card-body">
+              <h4>Se'i Sapi Sambal Matah</h4>
+              <p data-i18n="f1">Daging sapi se'i dengan sambal matah dan telur.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="round" src="images/sop-buntut.jpg" alt="Sop Buntut">
+            <div class="card-body">
+              <h4>Sop Buntut</h4>
+              <p data-i18n="f2">Sop buntut dengan tomat dan daun bawang.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="round" src="images/roti-bakar-choco-cheese.jpg" alt="Roti Bakar Choco Cheese">
+            <div class="card-body">
+              <h4>Roti Bakar Choco Cheese</h4>
+              <p data-i18n="f3">Roti bakar dengan cokelat dan keju parut.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="round" src="images/dimsum.jpg" alt="Dimsum">
+            <div class="card-body">
+              <div class="card-title-row">
+                <h4>Dimsum</h4>
+                <span class="tag" data-i18n="newTag">Baru</span>
+              </div>
+              <p data-i18n="f4">Dimsum hangat dari kukusan.</p>
+              <p class="price">Rp 25K</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="story" class="story-section">
+    <div class="container story-inner">
+      <div class="story-left">
+        <p class="eyebrow eyebrow-accent" data-i18n="navStory">Cerita Kami</p>
+        <h2 data-i18n="storyTitle">Tempat untuk memulai hari, mengulanginya, atau rehat sejenak.</h2>
+      </div>
+      <div class="story-right">
+        <p data-i18n="story1">Kloop Coffee dibuat dengan satu gagasan sederhana: kafe terbaik adalah yang bikin kamu ingin kembali.</p>
+        <p data-i18n="story2">[TULIS CERITA KAFE DI SINI: siapa kalian, dari mana biji kopinya, apa yang membuat Kloop berbeda.]</p>
+        <div class="button-row">
+          <a class="btn btn-accent" href="#visit" data-i18n="findUs">Cara ke sini</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="container visit-section">
+    <h2 data-i18n="visitTitle">Mampir ke Kloop</h2>
+    <div class="grid grid-visit">
+      <div class="info">
+        <div class="label" data-i18n="address">Alamat</div>
+        <div class="info-main">Graha Beka</div>
+        <div class="info-sub">Jl. RS Fatmawati No. 100, Cilandak, Jakarta Selatan</div>
+      </div>
+      <div class="info">
+        <div class="label" data-i18n="hours">Jam buka</div>
+        <div class="info-main" data-i18n="hoursValue">[JAM BUKA]</div>
+      </div>
+      <div class="info">
+        <div class="label" data-i18n="contact">Hubungi kami</div>
+        <a class="uline info-main" href="https://wa.me/62811137272">WhatsApp +62 811 137 272</a>
+        <a class="uline info-sub" href="https://www.instagram.com/kloopcoffee/">Instagram @kloopcoffee</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="logo-link" href="#top" aria-label="Kloop Coffee">
+      <img class="logo-footer" src="images/logo-light.png" alt="Kloop Coffee">
+    </a>
+    <div class="copyright" data-i18n="copyright">© 2026 Kloop Coffee. Hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<script src="js/translations.js"></script>
+<script src="js/app.js"></script>
 </body>
+</html>

@@ -69,7 +69,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
 .logo-link { display: flex; align-items: center; min-height: 44px; }
 .logo-nav { height: 52px; width: auto; }
 .logo-footer { height: 56px; width: auto; }
-.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-left: auto; }
+.nav { justify-content: flex-start; }
+.order-bar { display: none; }
 .navlink { padding: 10px 4px; font-weight: 500; }
 .navlink:hover { text-decoration: underline; text-underline-offset: 6px; }
 
@@ -259,6 +261,64 @@ h2 {
   padding-bottom: 40px;
 }
 .copyright { color: var(--footer-muted); font-size: 15px; }
+
+/* Telefoon / Telefon / Phone */
+@media (max-width: 640px) {
+  body { font-size: 16px; padding-bottom: 80px; }
+  .container { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+  /* Header: logo + taalknop op een rij, links eronder, bestelknop onderaan */
+  .nav { padding-top: 10px; padding-bottom: 6px; gap: 4px 12px; }
+  .logo-link { flex: 1 1 auto; }
+  .logo-nav { height: 40px; }
+  .lang-switch { order: 2; }
+  .lang-btn { min-height: 40px; min-width: 44px; padding: 0 12px; }
+  .nav-links { order: 3; flex: 1 1 100%; margin-left: 0; justify-content: space-between; gap: 0 8px; }
+  .navlink { padding: 10px 2px; font-size: 15px; }
+  .nav-order { display: none; }
+
+  .order-bar {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 20;
+    padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+  }
+  .order-bar .btn { display: block; text-align: center; padding: 14px 22px; }
+
+  /* Hero */
+  .hero { gap: 28px; padding-top: 20px; padding-bottom: 56px; }
+  .hero-text { gap: 20px; }
+  .hero h1 { font-size: 46px; }
+  .hero-sub { font-size: 17px; }
+  .hero-photos { gap: 12px; }
+  .arch-lower { margin-top: 36px; }
+  .button-row .btn { padding: 13px 22px; }
+  .btn-outline { padding: 11px 20px; }
+
+  /* Menu: twee kolommen */
+  .menu-inner { padding-top: 56px; padding-bottom: 56px; gap: 40px; }
+  .menu-head .btn { display: none; }
+  .menu-group { gap: 20px; }
+  .menu-group > h3 { font-size: 24px; }
+  .grid-drinks, .grid-food { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 12px; }
+  .card { gap: 10px; }
+  .card h4 { font-size: 17px; }
+  .card p { font-size: 14px; line-height: 1.4; }
+  .tag { font-size: 11px; padding: 2px 8px; }
+
+  /* Story en Visit */
+  .story-inner { padding-top: 56px; padding-bottom: 56px; gap: 24px; }
+  .story-right { font-size: 17px; }
+  .visit-section { padding-top: 56px; padding-bottom: 56px; gap: 32px; }
+  .info-main { font-size: 18px; }
+  .footer-inner { padding-top: 32px; padding-bottom: 32px; }
+  .logo-footer { height: 48px; }
+}
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }

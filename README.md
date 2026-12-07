@@ -15,4 +15,4 @@
 
 ## Code en demo
 - [Broncode](https://github.com/naome176/Informatica-CBN)
-- [Open de demo](https://JULLIE-DEMO)
+- [Open de demo](https://naome176.github.io/Informatica-CBN/)

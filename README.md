@@ -1,7 +1,7 @@
-# [Kloop Coffee]
+# Kloop Coffee
 
 ## Klantwens
-[De vriendin van de tante van Camilla wilt een mooiere en betere website voor haar cafe dan ze nu heeft.]
+De vriendin van de tante van Camilla wilt een mooiere en betere website voor haar cafe dan ze nu heeft.
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/naome176/Informatica-CBN/issues/8)

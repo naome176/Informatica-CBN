@@ -2,9 +2,9 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kloop Coffee</title>
-<meta name="description" content="Kloop Coffee, Jakarta Selatan. Kopi, makanan hangat dan tempat nyaman.">
+<meta name="description" content="Kloop Coffee. Kopi, makanan hangat dan tempat nyaman di Jakarta Selatan dan Yogyakarta.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap">
@@ -12,19 +12,20 @@
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="container nav">
-    <a class="logo-link" href="#top" aria-label="Kloop Coffee">
-      <img class="logo-nav" src="photos/logo-dark.png" alt="Kloop Coffee">
+<header class="site-header" id="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="logo-link" href="index.html" aria-label="Kloop Coffee">
+      <img class="logo-nav" src="photos/logo-color.png" alt="Kloop Coffee">
     </a>
     <div class="nav-links">
-      <a class="navlink" href="#menu" data-i18n="navMenu">Menu</a>
-      <a class="navlink" href="#story" data-i18n="navStory">Cerita Kami</a>
-      <a class="navlink" href="#visit" data-i18n="navVisit">Kunjungi Kami</a>
+        <a class="navlink" href="index.html" aria-current="page" data-i18n="navHome">Beranda</a>
+        <a class="navlink" href="menu.html" data-i18n="navMenu">Menu</a>
+        <a class="navlink" href="story.html" data-i18n="navStory">Cerita Kami</a>
+        <a class="navlink" href="visit.html" data-i18n="navVisit">Kunjungi Kami</a>
     </div>
-    <div class="lang-switch" role="group" aria-label="Language / Bahasa">
-      <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
-      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    <div class="switch" role="group" aria-label="Language / Bahasa">
+      <button type="button" data-lang="id" aria-pressed="true">ID</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
     <a class="btn btn-accent nav-order" href="https://wa.me/62811137272" data-i18n="order">Pesan via WhatsApp</a>
   </nav>
@@ -38,120 +39,30 @@
       <h1 data-i18n="h1">Kopi enak, bikin kamu balik lagi.</h1>
       <p class="hero-sub" data-i18n="heroSub">Kopi yang dibuat dengan teliti, makanan hangat, dan tempat nyaman untuk duduk selama kamu mau.</p>
       <div class="button-row">
-        <a class="btn btn-dark" href="#menu" data-i18n="seeMenu">Lihat menu</a>
-        <a class="btn btn-outline" href="#visit" data-i18n="findUs">Cara ke sini</a>
+        <a class="btn btn-dark" href="menu.html" data-i18n="seeMenu">Lihat menu</a>
+        <a class="btn btn-outline" href="visit.html" data-i18n="findUs">Cara ke sini</a>
       </div>
     </div>
     <div class="hero-photos">
-      <img class="arch" src="photos/doppio-shot.jpg" alt="Doppio Shot ice shaken espresso in a Kloop Coffee cup">
-      <img class="arch arch-lower" src="photos/es-kopi-susu-gula-aren.jpg" alt="Es Kopi Susu Gula Aren in a Kloop Coffee cup">
+      <img class="arch" src="photos/karin.jpg" alt="Karin, Kloop Coffee">
+      <img class="arch arch-lower" src="photos/blendlicious-frappe.jpg" alt="Kloop Blendlicious Frappe">
     </div>
   </section>
 
-  <section id="menu" class="menu-section">
-    <div class="container menu-inner">
-
-      <div class="menu-head">
-        <div class="menu-head-text">
-          <h2 data-i18n="menuTitle">Menu Kami</h2>
-          <p data-i18n="menuNote">Pesan atau tanya harga lewat WhatsApp.</p>
+  <section class="featured">
+    <div class="container featured-inner">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="featuredTitle">Pilihan dari menu kami</h2>
+          <p data-i18n="featuredNote">Beberapa menu Kloop yang bisa kamu coba.</p>
         </div>
-        <a class="btn btn-dark" href="https://wa.me/62811137272" data-i18n="order">Pesan via WhatsApp</a>
+        <a class="btn btn-dark" href="menu.html" data-i18n="fullMenu">Lihat menu lengkap</a>
       </div>
-
-      <div class="menu-group">
-        <h3 data-i18n="drinks">Minuman</h3>
-        <div class="grid grid-drinks">
-          <article class="card">
-            <img class="arch" src="photos/es-kopi-susu-gula-aren.jpg" alt="Es Kopi Susu Gula Aren">
-            <div class="card-body">
-              <h4>Es Kopi Susu Gula Aren</h4>
-              <p data-i18n="d1">Kopi susu dingin dengan gula aren.</p>
-            </div>
-          </article>
-          <article class="card">
-            <img class="arch" src="photos/doppio-shot.jpg" alt="Doppio Shot ice shaken espresso">
-            <div class="card-body">
-              <h4>Doppio Shot</h4>
-              <p data-i18n="d2">Ice shaken espresso.</p>
-            </div>
-          </article>
-          <article class="card">
-            <img class="arch" src="photos/oreo-coffee-frappe.jpg" alt="Oreo Coffee Frappe">
-            <div class="card-body">
-              <h4>Oreo Coffee Frappe</h4>
-              <p data-i18n="d3">Kopi frappe dengan krim dan Oreo.</p>
-            </div>
-          </article>
-          <article class="card">
-            <img class="arch" src="photos/dark-choco-coffee-frappe.jpg" alt="Dark Choco Coffee Frappe">
-            <div class="card-body">
-              <h4>Dark Choco Coffee Frappe</h4>
-              <p data-i18n="d4">Kopi frappe cokelat pekat dengan whipped cream.</p>
-            </div>
-          </article>
-          <article class="card">
-            <img class="arch" src="photos/matcha-frappe.jpg" alt="Matcha Frappe">
-            <div class="card-body">
-              <h4>Matcha Frappe</h4>
-              <p data-i18n="d5">Frappe matcha dengan whipped cream.</p>
-            </div>
-          </article>
-          <article class="card">
-            <img class="arch" src="photos/lychee-bright.jpg" alt="Lychee Bright">
-            <div class="card-body">
-              <div class="card-title-row">
-                <h4>Lychee Bright</h4>
-                <span class="tag" data-i18n="newTag">Baru</span>
-              </div>
-              <p data-i18n="d6">Rasa baru: lychee segar dengan mint.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <div class="menu-group">
-        <h3 data-i18n="food">Makanan</h3>
-        <div class="grid grid-food">
-          <article class="card">
-            <img class="round" src="photos/sei-sapi-sambal-matah.jpg" alt="Se'i Sapi Sambal Matah">
-            <div class="card-body">
-              <h4>Se'i Sapi Sambal Matah</h4>
-              <p data-i18n="f1">Daging sapi se'i dengan sambal matah dan telur.</p>
-            </div>
-          </article>
-          <article class="card">
-            <img class="round" src="photos/sop-buntut.jpg" alt="Sop Buntut">
-            <div class="card-body">
-              <h4>Sop Buntut</h4>
-              <p data-i18n="f2">Sop buntut dengan tomat dan daun bawang.</p>
-            </div>
-          </article>
-          <article class="card">
-            <img class="round" src="photos/roti-bakar-choco-cheese.jpg" alt="Roti Bakar Choco Cheese">
-            <div class="card-body">
-              <h4>Roti Bakar Choco Cheese</h4>
-              <p data-i18n="f3">Roti bakar dengan cokelat dan keju parut.</p>
-            </div>
-          </article>
-          <article class="card">
-            <img class="round" src="photos/dimsum.jpg" alt="Dimsum">
-            <div class="card-body">
-              <div class="card-title-row">
-                <h4>Dimsum</h4>
-                <span class="tag" data-i18n="newTag">Baru</span>
-              </div>
-              <p data-i18n="f4">Dimsum hangat dari kukusan.</p>
-              <p class="price">Rp 25K</p>
-            </div>
-          </article>
-        </div>
-      </div>
-
+      <div class="grid grid-featured" id="featured-root"></div>
     </div>
   </section>
 
-  <section id="story" class="story-section">
+  <section class="story-section">
     <div class="container story-inner">
       <div class="story-left">
         <p class="eyebrow eyebrow-accent" data-i18n="navStory">Cerita Kami</p>
@@ -159,43 +70,36 @@
       </div>
       <div class="story-right">
         <p data-i18n="story1">Kloop Coffee dibuat dengan satu gagasan sederhana: kafe terbaik adalah yang bikin kamu ingin kembali.</p>
-        <p data-i18n="story2">[TULIS CERITA KAFE DI SINI: siapa kalian, dari mana biji kopinya, apa yang membuat Kloop berbeda.]</p>
-        <div class="button-row">
-          <a class="btn btn-accent" href="#visit" data-i18n="findUs">Cara ke sini</a>
-        </div>
+        <a class="btn btn-accent" href="story.html" data-i18n="readStory">Baca cerita kami</a>
       </div>
     </div>
   </section>
-
-  <section id="visit" class="container visit-section">
-    <h2 data-i18n="visitTitle">Mampir ke Kloop</h2>
-    <div class="grid grid-visit">
-      <div class="info">
-        <div class="label" data-i18n="address">Alamat</div>
-        <div class="info-main">Graha Beka</div>
-        <div class="info-sub">Jl. RS Fatmawati No. 100, Cilandak, Jakarta Selatan</div>
-      </div>
-      <div class="info">
-        <div class="label" data-i18n="hours">Jam buka</div>
-        <div class="info-main" data-i18n="hoursValue">[JAM BUKA]</div>
-      </div>
-      <div class="info">
-        <div class="label" data-i18n="contact">Hubungi kami</div>
-        <a class="uline info-main" href="https://wa.me/62811137272">WhatsApp +62 811 137 272</a>
-        <a class="uline info-sub" href="https://www.instagram.com/kloopcoffee/">Instagram @kloopcoffee</a>
-      </div>
-    </div>
-  </section>
-
 </main>
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <a class="logo-link" href="#top" aria-label="Kloop Coffee">
-      <img class="logo-footer" src="photos/logo-light.png" alt="Kloop Coffee">
-    </a>
-    <div class="copyright" data-i18n="copyright">© 2026 Kloop Coffee. Hak cipta dilindungi.</div>
+    <div class="footer-brand">
+      <a href="index.html" aria-label="Kloop Coffee"><img class="logo-footer" src="photos/logo-color-light.png" alt="Kloop Coffee"></a>
+      <p class="footer-tag" data-i18n="footerTag">Kopi enak, makanan hangat, dan tempat nyaman.</p>
+    </div>
+    <div class="footer-col">
+      <h3 data-i18n="branches">Cabang</h3>
+      <a class="footer-addr" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20RS.%20Fatmawati%20Raya%20No.100%2C%20RT.7%2FRW.9%2C%20Cilandak%20Bar.%2C%20Kec.%20Cilandak%2C%20Kota%20Jakarta%20Selatan%2C%20Daerah%20Khusus%20Ibukota%20Jakarta%2012430%2C%20Indonesia" target="_blank" rel="noopener">
+        <strong data-i18n="branchJakarta">Jakarta Selatan</strong>
+        <span>Jl. RS. Fatmawati Raya No.100, Cilandak, Jakarta Selatan 12430</span>
+      </a>
+      <a class="footer-addr" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Pantai%20Glagah%2C%20Kadilangu%20Kidul%2C%20Temon%20Kulon%2C%20Kec.%20Temon%2C%20Kabupaten%20Kulon%20Progo%2C%20Daerah%20Istimewa%20Yogyakarta%2055654%2C%20Indonesia" target="_blank" rel="noopener">
+        <strong data-i18n="branchJogja">Kulon Progo, Yogyakarta</strong>
+        <span>Jl. Pantai Glagah, Temon, Kulon Progo, DI Yogyakarta 55654</span>
+      </a>
+    </div>
+    <div class="footer-col">
+      <h3 data-i18n="contact">Hubungi kami</h3>
+      <a class="footer-link" href="https://wa.me/62811137272">WhatsApp +62 811 137 272</a>
+      <a class="footer-link" href="https://www.instagram.com/kloopcoffee/">Instagram @kloopcoffee</a>
+    </div>
   </div>
+  <div class="copyright" data-i18n="copyright">© 2026 Kloop Coffee. Hak cipta dilindungi.</div>
 </footer>
 
 <div class="order-bar">
@@ -203,6 +107,7 @@
 </div>
 
 <script src="translations.js"></script>
+<script src="menu-data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

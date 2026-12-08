@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kloop Coffee</title>
+<meta name="description" content="Menu Kloop Coffee: kopi, frappe, minuman segar dan makanan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-title-key="navMenu">
+
+<header class="site-header" id="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="logo-link" href="index.html" aria-label="Kloop Coffee">
+      <img class="logo-nav" src="photos/logo-color.png" alt="Kloop Coffee">
+    </a>
+    <div class="nav-links">
+        <a class="navlink" href="index.html" data-i18n="navHome">Beranda</a>
+        <a class="navlink" href="menu.html" aria-current="page" data-i18n="navMenu">Menu</a>
+        <a class="navlink" href="story.html" data-i18n="navStory">Cerita Kami</a>
+        <a class="navlink" href="visit.html" data-i18n="navVisit">Kunjungi Kami</a>
+    </div>
+    <div class="switch" role="group" aria-label="Language / Bahasa">
+      <button type="button" data-lang="id" aria-pressed="true">ID</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-accent nav-order" href="https://wa.me/62811137272" data-i18n="order">Pesan via WhatsApp</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="container page-head">
+    <div class="page-head-text">
+      <h1 class="page-title" data-i18n="menuTitle">Menu Kami</h1>
+      <p data-i18n="menuNote">Pesan atau tanya harga lewat WhatsApp.</p>
+    </div>
+    <div class="currency-box">
+      <span class="label" data-i18n="currencyLabel">Mata uang</span>
+      <div class="switch" role="group" aria-label="Currency / Mata uang">
+        <button type="button" data-currency="idr" aria-pressed="true">Rp</button>
+        <button type="button" data-currency="eur" aria-pressed="false">€</button>
+      </div>
+      <p class="rate-note" id="rate-note"></p>
+    </div>
+  </section>
+
+  <div class="menu-tabs" id="menu-tabs">
+    <div class="container tabs-inner" id="menu-tabs-inner"></div>
+  </div>
+
+  <div class="container menu-body" id="menu-root"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" aria-label="Kloop Coffee"><img class="logo-footer" src="photos/logo-color-light.png" alt="Kloop Coffee"></a>
+      <p class="footer-tag" data-i18n="footerTag">Kopi enak, makanan hangat, dan tempat nyaman.</p>
+    </div>
+    <div class="footer-col">
+      <h3 data-i18n="branches">Cabang</h3>
+      <a class="footer-addr" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20RS.%20Fatmawati%20Raya%20No.100%2C%20RT.7%2FRW.9%2C%20Cilandak%20Bar.%2C%20Kec.%20Cilandak%2C%20Kota%20Jakarta%20Selatan%2C%20Daerah%20Khusus%20Ibukota%20Jakarta%2012430%2C%20Indonesia" target="_blank" rel="noopener">
+        <strong data-i18n="branchJakarta">Jakarta Selatan</strong>
+        <span>Jl. RS. Fatmawati Raya No.100, Cilandak, Jakarta Selatan 12430</span>
+      </a>
+      <a class="footer-addr" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Pantai%20Glagah%2C%20Kadilangu%20Kidul%2C%20Temon%20Kulon%2C%20Kec.%20Temon%2C%20Kabupaten%20Kulon%20Progo%2C%20Daerah%20Istimewa%20Yogyakarta%2055654%2C%20Indonesia" target="_blank" rel="noopener">
+        <strong data-i18n="branchJogja">Kulon Progo, Yogyakarta</strong>
+        <span>Jl. Pantai Glagah, Temon, Kulon Progo, DI Yogyakarta 55654</span>
+      </a>
+    </div>
+    <div class="footer-col">
+      <h3 data-i18n="contact">Hubungi kami</h3>
+      <a class="footer-link" href="https://wa.me/62811137272">WhatsApp +62 811 137 272</a>
+      <a class="footer-link" href="https://www.instagram.com/kloopcoffee/">Instagram @kloopcoffee</a>
+    </div>
+  </div>
+  <div class="copyright" data-i18n="copyright">© 2026 Kloop Coffee. Hak cipta dilindungi.</div>
+</footer>
+
+<div class="order-bar">
+  <a class="btn btn-accent" href="https://wa.me/62811137272" data-i18n="order">Pesan via WhatsApp</a>
+</div>
+
+<script src="translations.js"></script>
+<script src="menu-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
